@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - TorchKit</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #fff;
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #34495e;
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+        h3 {
+            color: #555;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+        p, li {
+            margin-bottom: 10px;
+        }
+        ul {
+            margin-left: 20px;
+        }
+        a {
+            color: #3498db;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .section {
+            margin-bottom: 30px;
+        }
+        .contact-info {
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+        @media (max-width: 600px) {
+            body {
+                padding: 15px;
+            }
+            h1 {
+                font-size: 24px;
+            }
+            h2 {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Privacy Policy</h1>
+    <p><strong>Last Updated:</strong> [Date]</p>
+    
+    <div class="section">
+        <p>This Privacy Policy describes how TorchKit ("we", "our", or "the app") handles information when you use our application. TorchKit is a local-first utility application that processes data primarily on your device.</p>
+    </div>
+
+    <h2>1. Device and Identifiers</h2>
+    <div class="section">
+        <h3>1.1 Advertising Identifiers</h3>
+        <p>We may access and use the following identifiers for advertising and analytics purposes:</p>
+        <ul>
+            <li><strong>Google Advertising ID (GAID)</strong>: Used by our advertising partners to serve personalized ads and measure ad performance.</li>
+            <li><strong>Android ID</strong>: May be used as a fallback identifier for advertising when GAID is not available.</li>
+        </ul>
+        <p>You can reset your advertising ID or opt out of personalized ads through your device settings.</p>
+        
+        <h3>1.2 Application Identifiers</h3>
+        <p>We may use anonymous application identifiers to distinguish unique installations for analytics and crash reporting purposes. These identifiers cannot be used to identify you personally.</p>
+    </div>
+
+    <h2>2. Runtime Permissions</h2>
+    <div class="section">
+        <p>The app requests the following permissions at runtime, only when needed for specific features:</p>
+        <ul>
+            <li><strong>CAMERA</strong>: Required for magnifier, QR code scanner features. Used locally to process camera feed.</li>
+            <li><strong>RECORD_AUDIO</strong>: Required for decibel meter feature. Used locally to measure ambient sound levels.</li>
+            <li><strong>ACCESS_FINE_LOCATION / ACCESS_COARSE_LOCATION</strong>: Required for compass feature. Used locally to calculate device orientation.</li>
+            <li><strong>FLASHLIGHT</strong>: Required for flashlight feature. Used locally to control device flash.</li>
+            <li><strong>INTERNET</strong>: Required for displaying ads and sending analytics/crash reports.</li>
+            <li><strong>ACCESS_NETWORK_STATE</strong>: Used to check network connectivity for ads and analytics.</li>
+            <li><strong>VIBRATE</strong>: Used for haptic feedback in various tools.</li>
+            <li><strong>WAKE_LOCK</strong>: Used to keep screen on during active tool usage.</li>
+            <li><strong>SYSTEM_ALERT_WINDOW</strong>: Used to display overlay content when needed.</li>
+            <li><strong>QUERY_ALL_PACKAGES</strong>: Required by TopOn SDK for ad attribution. Used to verify installed apps for fraud prevention.</li>
+        </ul>
+        <p>You can revoke these permissions at any time through your device settings. Revoking permissions may limit app functionality.</p>
+    </div>
+
+    <h2>3. Data Categories and Purposes</h2>
+    <div class="section">
+        <h3>3.1 Data We Collect</h3>
+        <ul>
+            <li><strong>Device Information</strong>: Device model, operating system version, screen resolution, device identifiers (GAID, Android ID).</li>
+            <li><strong>Usage Data</strong>: Feature usage, session duration, crash logs, performance metrics.</li>
+            <li><strong>Diagnostic Data</strong>: Error logs, crash reports, performance issues.</li>
+            <li><strong>Advertising Interaction Data</strong>: Ad views, clicks, conversions (handled by ad networks).</li>
+            <li><strong>Sensor Data</strong>: Accelerometer, magnetometer, light sensor readings (processed locally, not transmitted).</li>
+        </ul>
+        
+        <h3>3.2 Purposes of Data Collection</h3>
+        <ul>
+            <li><strong>Advertising and Frequency Control</strong>: To display relevant ads and limit ad frequency through TopOn SDK and ad networks.</li>
+            <li><strong>Anonymous Analytics</strong>: To understand app usage patterns and improve user experience through Firebase Analytics.</li>
+            <li><strong>App Functionality</strong>: To provide core features (flashlight, magnifier, compass, level, QR scanner, decibel meter, lux meter, stopwatch, strobe studio).</li>
+            <li><strong>Crash Reporting</strong>: To identify and fix app crashes through Firebase Crashlytics.</li>
+            <li><strong>Performance Monitoring</strong>: To track app performance and optimize loading times through Firebase Performance.</li>
+        </ul>
+        <p><strong>Important:</strong> All tool functionality processes data locally on your device. Camera feeds, audio recordings, and sensor readings are not uploaded to servers unless explicitly required for specific features (e.g., crash reporting).</p>
+    </div>
+
+    <h2>4. Data Processing Location and Association</h2>
+    <div class="section">
+        <h3>4.1 Local Processing (Default)</h3>
+        <p>The following data is processed exclusively on your device and is never uploaded:</p>
+        <ul>
+            <li>Camera feed for magnifier and QR scanner</li>
+            <li>Audio input for decibel meter</li>
+            <li>Sensor readings (accelerometer, magnetometer, light sensor)</li>
+            <li>User interactions within tools</li>
+        </ul>
+        
+        <h3>4.2 Data Upload</h3>
+        <p>The following data may be uploaded to third-party servers:</p>
+        <ul>
+            <li><strong>Crash Reports</strong>: Sent to Firebase Crashlytics to help identify and fix app crashes.</li>
+            <li><strong>Analytics Events</strong>: Sent to Firebase Analytics for usage analysis.</li>
+            <li><strong>Performance Metrics</strong>: Sent to Firebase Performance for app optimization.</li>
+            <li><strong>Advertising Data</strong>: Shared with ad networks (AdMob, Meta, Unity Ads, Pangle) for ad delivery and attribution.</li>
+        </ul>
+        
+        <h3>4.3 Personal Identification</h3>
+        <p>We do not associate collected data with your personal identity (name, email, phone number). All analytics and advertising identifiers are anonymous and cannot be used to identify you directly.</p>
+        
+        <h3>4.4 Cross-App Tracking</h3>
+        <p>Advertising identifiers (GAID) may be used by ad networks for cross-app tracking and personalized advertising. You can opt out of personalized ads through your device settings or ad network privacy controls.</p>
+    </div>
+
+    <h2>5. Third-Party SDKs</h2>
+    <div class="section">
+        <p>We integrate the following third-party SDKs in our app:</p>
+        
+        <h3>5.1 Advertising Aggregation and Platforms</h3>
+        <ul>
+            <li><strong>TopOn SDK</strong> (v6.5.36)
+                <ul>
+                    <li>Purpose: Ad mediation and aggregation</li>
+                    <li>Data: Device identifiers, ad interaction data</li>
+                    <li>Privacy Policy: <a href="https://docs.topon.com/en/docs/privacy-policy/" target="_blank">https://docs.topon.com/en/docs/privacy-policy/</a></li>
+                </ul>
+            </li>
+            <li><strong>Google AdMob</strong> (v24.6.0)
+                <ul>
+                    <li>Purpose: Display advertising</li>
+                    <li>Data: Advertising ID, device information, ad interaction data</li>
+                    <li>Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a></li>
+                </ul>
+            </li>
+            <li><strong>Meta (Facebook) Audience Network</strong> (v6.20.0)
+                <ul>
+                    <li>Purpose: Display advertising</li>
+                    <li>Data: Advertising ID, device information, ad interaction data</li>
+                    <li>Privacy Policy: <a href="https://www.facebook.com/privacy/explanation" target="_blank">https://www.facebook.com/privacy/explanation</a></li>
+                </ul>
+            </li>
+            <li><strong>Unity Ads</strong> (v4.16.1)
+                <ul>
+                    <li>Purpose: Video advertising</li>
+                    <li>Data: Advertising ID, device information, ad interaction data</li>
+                    <li>Privacy Policy: <a href="https://unity3d.com/legal/privacy-policy" target="_blank">https://unity3d.com/legal/privacy-policy</a></li>
+                </ul>
+            </li>
+            <li><strong>Pangle (ByteDance)</strong> (v7.6.0.2)
+                <ul>
+                    <li>Purpose: Display advertising</li>
+                    <li>Data: Advertising ID, device information, ad interaction data</li>
+                    <li>Privacy Policy: <a href="https://www.pangleglobal.com/privacy" target="_blank">https://www.pangleglobal.com/privacy</a></li>
+                </ul>
+            </li>
+            <li><strong>SmartDigimkttech SDK</strong> (v6.5.38)
+                <ul>
+                    <li>Purpose: Ad exchange</li>
+                    <li>Data: Device identifiers, ad interaction data</li>
+                    <li>Privacy Policy: Contact via TopOn documentation</li>
+                </ul>
+            </li>
+        </ul>
+        
+        <h3>5.2 Analytics and Attribution</h3>
+        <ul>
+            <li><strong>Firebase Analytics</strong> (via Firebase BOM 33.7.0)
+                <ul>
+                    <li>Purpose: Usage analytics and user behavior tracking</li>
+                    <li>Data: Device identifiers, app usage events, user interactions</li>
+                    <li>Privacy Policy: <a href="https://firebase.google.com/support/privacy" target="_blank">https://firebase.google.com/support/privacy</a></li>
+                </ul>
+            </li>
+            <li><strong>Firebase Crashlytics</strong> (via Firebase BOM 33.7.0)
+                <ul>
+                    <li>Purpose: Crash reporting and error tracking</li>
+                    <li>Data: Crash logs, stack traces, device information</li>
+                    <li>Privacy Policy: <a href="https://firebase.google.com/support/privacy" target="_blank">https://firebase.google.com/support/privacy</a></li>
+                </ul>
+            </li>
+            <li><strong>Firebase Performance</strong> (via Firebase BOM 33.7.0)
+                <ul>
+                    <li>Purpose: Performance monitoring</li>
+                    <li>Data: App performance metrics, loading times</li>
+                    <li>Privacy Policy: <a href="https://firebase.google.com/support/privacy" target="_blank">https://firebase.google.com/support/privacy</a></li>
+                </ul>
+            </li>
+            <li><strong>Firebase Remote Config</strong> (via Firebase BOM 33.7.0)
+                <ul>
+                    <li>Purpose: Feature flags and A/B testing</li>
+                    <li>Data: App instance ID, feature usage</li>
+                    <li>Privacy Policy: <a href="https://firebase.google.com/support/privacy" target="_blank">https://firebase.google.com/support/privacy</a></li>
+                </ul>
+            </li>
+        </ul>
+        
+        <p><strong>Note:</strong> These SDKs may collect information independently. We encourage you to review their privacy policies to understand their data practices.</p>
+    </div>
+
+    <h2>6. Consent and User Controls</h2>
+    <div class="section">
+        <h3>6.1 GDPR/UMP (User Messaging Platform)</h3>
+        <p>For users in the European Economic Area (EEA), we comply with GDPR requirements. You have the right to:</p>
+        <ul>
+            <li>Access your personal data</li>
+            <li>Rectify inaccurate data</li>
+            <li>Erase your data</li>
+            <li>Object to processing</li>
+            <li>Data portability</li>
+            <li>Withdraw consent</li>
+        </ul>
+        <p>You can manage your consent preferences through your device settings or by contacting us directly.</p>
+        
+        <h3>6.2 iOS App Tracking Transparency (ATT)</h3>
+        <p>If this app is available on iOS, we respect iOS ATT requirements and request permission before tracking across apps and websites.</p>
+        
+        <h3>6.3 Personalized vs. Non-Personalized Ads</h3>
+        <p>You can choose between personalized and non-personalized ads:</p>
+        <ul>
+            <li><strong>Personalized Ads</strong>: Use your advertising ID and interests to show relevant ads.</li>
+            <li><strong>Non-Personalized Ads</strong>: Show generic ads without using your advertising ID for personalization.</li>
+        </ul>
+        <p>You can change this preference in your device settings under "Ads" or "Privacy".</p>
+        
+        <h3>6.4 Withdrawing Consent</h3>
+        <p>You can withdraw your consent for data collection at any time by:</p>
+        <ul>
+            <li>Uninstalling the app</li>
+            <li>Resetting your advertising ID in device settings</li>
+            <li>Contacting us to request data deletion</li>
+        </ul>
+        <p>Note: Some data (e.g., crash reports) may be retained for a limited period after uninstall to improve app stability.</p>
+    </div>
+
+    <h2>7. Data Sharing, Retention, and Security</h2>
+    <div class="section">
+        <h3>7.1 Data Sharing</h3>
+        <p>We share data with the following parties:</p>
+        <ul>
+            <li><strong>Ad Networks</strong>: AdMob, Meta, Unity Ads, Pangle for ad delivery and measurement</li>
+            <li><strong>Analytics Providers</strong>: Firebase (Google) for usage analytics and crash reporting</li>
+            <li><strong>Ad Mediation Platform</strong>: TopOn for ad aggregation and optimization</li>
+        </ul>
+        <p>We do not sell your data to third parties.</p>
+        
+        <h3>7.2 Data Retention</h3>
+        <ul>
+            <li><strong>Analytics Data</strong>: Retained for up to 14 months by Firebase Analytics</li>
+            <li><strong>Crash Reports</strong>: Retained for up to 90 days by Firebase Crashlytics</li>
+            <li><strong>Advertising Data</strong>: Retained according to each ad network's policy (typically 30-90 days)</li>
+            <li><strong>Local Data</strong>: Stored on your device until you uninstall the app or clear app data</li>
+        </ul>
+        
+        <h3>7.3 Security Measures</h3>
+        <ul>
+            <li><strong>Encryption</strong>: All data transmitted to third-party servers is encrypted using HTTPS/TLS</li>
+            <li><strong>Sandboxing</strong>: App data is stored in Android's sandboxed storage, isolated from other apps</li>
+            <li><strong>Minimum Permissions</strong>: We only request permissions necessary for app functionality</li>
+            <li><strong>No Backend Servers</strong>: Core app features operate locally without requiring our own servers</li>
+        </ul>
+    </div>
+
+    <h2>8. Regional Compliance and User Rights</h2>
+    <div class="section">
+        <h3>8.1 GDPR (European Economic Area)</h3>
+        <p>If you are located in the EEA, you have additional rights under GDPR:</p>
+        <ul>
+            <li>Right to access your data</li>
+            <li>Right to rectification</li>
+            <li>Right to erasure ("right to be forgotten")</li>
+            <li>Right to restrict processing</li>
+            <li>Right to data portability</li>
+            <li>Right to object to processing</li>
+            <li>Right to withdraw consent</li>
+        </ul>
+        
+        <h3>8.2 CCPA/CPRA (California)</h3>
+        <p>If you are a California resident, you have rights under CCPA/CPRA:</p>
+        <ul>
+            <li>Right to know what personal information is collected</li>
+            <li>Right to delete personal information</li>
+            <li>Right to opt-out of sale (we do not sell personal information)</li>
+            <li>Right to non-discrimination for exercising your privacy rights</li>
+        </ul>
+        
+        <h3>8.3 Exercising Your Rights</h3>
+        <p>To exercise any of these rights, please contact us using the information provided in Section 9 (Contact Information). We will respond to your request within 30 days.</p>
+    </div>
+
+    <h2>9. Contact Information</h2>
+    <div class="section contact-info">
+        <p>If you have questions about this Privacy Policy or wish to exercise your privacy rights, please contact us:</p>
+        <p><strong>Email:</strong> <a href="mailto:privacy@example.com">privacy@example.com</a></p>
+        <p><strong>Note:</strong> Please replace privacy@example.com with your actual contact email address.</p>
+    </div>
+
+    <h2>10. Core Statement</h2>
+    <div class="section">
+        <p><strong>Local-First Architecture:</strong> TorchKit is designed as a local-first application. All core tool functionality (flashlight, magnifier, compass, level, QR scanner, decibel meter, lux meter, stopwatch, strobe studio) processes data exclusively on your device. No camera feeds, audio recordings, or sensor readings are uploaded to our servers.</p>
+        
+        <p><strong>Cloud Features:</strong> If we introduce cloud-based features in the future, we will:</p>
+        <ul>
+            <li>Notify you clearly about such features</li>
+            <li>Obtain your explicit consent before enabling cloud processing</li>
+            <li>Update this Privacy Policy to reflect any changes</li>
+            <li>Allow you to opt out of cloud features and use local-only alternatives</li>
+        </ul>
+        
+        <p><strong>Data Minimization:</strong> We collect only the minimum data necessary to provide app functionality, display ads, and improve app stability through crash reporting.</p>
+    </div>
+
+    <h2>11. Changes to This Privacy Policy</h2>
+    <div class="section">
+        <p>We may update this Privacy Policy from time to time. We will notify you of any material changes by updating the "Last Updated" date at the top of this policy. We encourage you to review this Privacy Policy periodically.</p>
+    </div>
+
+    <hr style="margin-top: 40px; border: none; border-top: 1px solid #ddd;">
+    <p style="text-align: center; color: #777; font-size: 14px;">
+        © [Year] TorchKit. All rights reserved.
+    </p>
+</body>
+</html>
+
